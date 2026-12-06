@@ -28,7 +28,7 @@
 	},
 	"homepage": "https://github.com/Marabyte/marabyte.com#readme",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"wrangler": "4.168.0"
 	},
 	"dependencies": {
